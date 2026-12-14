@@ -953,8 +953,7 @@ function carCard(c,cat){
     <div class="car-info">
       <div class="car-top">
         <div>
-          <div class="car-brand">${c.brand}</div>
-          <div class="car-name">${c.name}</div>
+          <div class="car-name">${c.brand} ${c.name}</div>
         </div>
         <div class="car-price" data-aed="${String(c.price||'').replace(/,/g,'')}"><b class="price-val">${c.price?'AED '+c.price:'Ask for price'}</b><span>${c.price?(cat==='Chauffeur'?'per day · all-inclusive':'per day · no deposit'):'message us on WhatsApp'}</span></div>
       </div>
