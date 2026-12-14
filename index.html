@@ -145,7 +145,7 @@ nav.solid{padding:11px clamp(22px,5vw,72px);border-color:var(--line)}
 .nav-links a::after{content:'';position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);transition:width .4s var(--ease)}
 .nav-links a:hover{color:#fff}
 .nav-links a:hover::after{width:100%}
-.nav-book{font-family:var(--display);font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#0a0a0a;background:var(--gold);padding:11px 24px;border-radius:2px;transition:.35s var(--ease)}
+.nav-book{font-family:var(--display);font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#0a0a0a;background:var(--gold);padding:11px 24px;border-radius:10px;transition:.35s var(--ease)}
 .nav-actions{display:flex;align-items:center;gap:14px}
 .curr-sel{background:transparent;border:1px solid var(--line);color:var(--text);font-family:var(--body);font-size:.78rem;
   padding:7px 10px;border-radius:4px;cursor:pointer;appearance:none;text-align:center}
@@ -181,7 +181,7 @@ nav.solid{padding:11px clamp(22px,5vw,72px);border-color:var(--line)}
 }
 .mmenu a:hover{color:var(--gold);background:rgba(201,162,75,.06)}
 .mmenu a.mmenu-cta{
-  color:#0a0a0a;background:var(--gold);margin:18px 22px 22px;border-radius:3px;
+  color:#0a0a0a;background:var(--gold);margin:18px 22px 22px;border-radius:10px;
   text-align:center;border-bottom:0;font-family:var(--display);
   font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;padding:15px 20px;
 }
@@ -258,7 +258,7 @@ body.loaded .hero-ctas{opacity:1;transform:none}
      border-top on sections like #faq still marks a clear boundary. */
   .wrap{padding-top:56px;padding-bottom:56px}
 }
-.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;padding:16px 32px;border-radius:2px;transition:.35s var(--ease);cursor:pointer;border:1px solid transparent}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;padding:16px 32px;border-radius:10px;transition:.35s var(--ease);cursor:pointer;border:1px solid transparent}
 .btn-gold{background:var(--gold);color:#0a0a0a}
 .btn-gold:hover{background:#e0bc66;transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,75,.28)}
 .btn-line{border-color:rgba(242,239,233,.28);color:var(--text)}
@@ -344,7 +344,7 @@ img.lz.lz-on{opacity:1}
 .car-info{display:flex;flex-direction:column;flex:1}
 .car-cta{margin-top:auto;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line)}
 /* expandable all-features (chauffeur) */
-.feat-toggle{width:100%;margin-top:14px;background:none;border:1px solid var(--line);border-radius:4px;color:var(--muted);font-family:var(--display);font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;padding:11px 14px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;transition:.35s}
+.feat-toggle{width:100%;margin-top:14px;background:none;border:1px solid var(--line);border-radius:10px;color:var(--muted);font-family:var(--display);font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;padding:11px 14px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;transition:.35s}
 .feat-toggle:hover{border-color:rgba(201,162,75,.35);color:var(--gold)}
 .feat-toggle .chev{transition:transform .45s var(--ease);font-size:.7rem}
 .car.expanded .feat-toggle{border-color:rgba(201,162,75,.35);color:var(--gold)}
@@ -354,7 +354,7 @@ img.lz.lz-on{opacity:1}
 .feat-panel li{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:10px}
 .feat-panel li::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0}
 .car-specline{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
-.wa-mini{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text);border:1px solid rgba(242,239,233,.22);padding:10px 16px;border-radius:2px;transition:.35s var(--ease);white-space:nowrap}
+.wa-mini{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text);border:1px solid rgba(242,239,233,.22);padding:10px 16px;border-radius:10px;transition:.35s var(--ease);white-space:nowrap}
 .wa-mini svg{width:13px;height:13px;fill:var(--wa);transition:.35s}
 .wa-mini:hover{border-color:var(--wa);color:#fff;background:rgba(34,165,92,.08)}
 
@@ -511,7 +511,7 @@ footer{border-top:1px solid var(--line);background:#060606}
 .cookie-actions{display:flex;gap:10px;flex-shrink:0;margin-top:2px}
 .cookie-actions button{
   flex:1;font-family:var(--display);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
-  padding:13px 18px;border-radius:5px;cursor:pointer;border:1px solid var(--line);background:none;color:var(--text);
+  padding:13px 18px;border-radius:10px;cursor:pointer;border:1px solid var(--line);background:none;color:var(--text);
   transition:.3s var(--ease);
 }
 #cookieAccept{background:var(--gold);color:#0a0a0a;border-color:var(--gold)}
