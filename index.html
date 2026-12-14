@@ -68,7 +68,7 @@ window.royaleLoadTrackers = function(){
   "image": "https://royalesupercars.com/images/img_005.jpg",
   "url": "https://royalesupercars.com/",
   "telephone": "+971567013448",
-  "priceRange": "AED 1,499 - AED 1,800",
+  "priceRange": "AED 1,499 - AED 2,700",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Dubai",
@@ -854,15 +854,15 @@ const CONFIG = {
     {brand:'Brabus', name:'G63 2025', price:'1,800', type:'Luxury SUV', seats:5,
      feats:['White / Purple','Tuned exhaust','Widebody kit'],
      images:[{src:IMG.g63purple.front,view:'front exterior view'}, {src:IMG.g63purple.rear,view:'rear exterior view'}, {src:IMG.g63purple.doorOpen,view:'door open interior view'}, {src:IMG.g63purple.seats,view:'leather interior seats'}, {src:IMG.g63purple.dash,view:'dashboard and interior'}]},
-    {brand:'Lamborghini', name:'Urus Performante Blue', price:'', type:'Luxury SUV', seats:5, feats:['Light blue / Black','Performante','Twin-turbo V8'],
+    {brand:'Lamborghini', name:'Urus Performante', waName:'Lamborghini Urus Performante (blue)', price:'2,700', type:'Luxury SUV', seats:5, feats:['Light blue / Black','Performante','Twin-turbo V8'],
      images:[{src:'images/urus-perf-blue-1.jpg',view:'front three-quarter view'}, {src:'images/urus-perf-blue-2.jpg',view:'front three-quarter view'}, {src:'images/urus-perf-blue-3.jpg',view:'front exterior view'}, {src:'images/urus-perf-blue-4.jpg',view:'rear three-quarter view'}, {src:'images/urus-perf-blue-5.jpg',view:'dashboard and interior'}, {src:'images/urus-perf-blue-6.jpg',view:'leather interior seats'}]},
-    {brand:'Porsche', name:'GT3', price:'', type:'Sports car', seats:2, feats:['Chalk grey','Rear wing','Bucket seats'],
+    {brand:'Porsche', name:'GT3', price:'2,500', type:'Sports car', seats:2, feats:['Chalk grey','Rear wing','Bucket seats'],
      images:[{src:'images/gt3-1.jpg',view:'front three-quarter view'}, {src:'images/gt3-2.jpg',view:'front three-quarter view'}, {src:'images/gt3-3.jpg',view:'rear three-quarter view'}, {src:'images/gt3-4.jpg',view:'dashboard and steering wheel'}, {src:'images/gt3-5.jpg',view:'centre console'}, {src:'images/gt3-6.jpg',view:'bucket seats'}]},
-    {brand:'Range Rover', name:'SV First Edition', price:'', type:'Luxury SUV', seats:5, feats:['Satin grey','Carbon bonnet','Panoramic roof'],
+    {brand:'Range Rover', name:'SV First Edition', price:'1,700', type:'Luxury SUV', seats:5, feats:['Satin grey','Carbon bonnet','Panoramic roof'],
      images:[{src:'images/rr-sv-1.jpg',view:'front three-quarter view'}, {src:'images/rr-sv-2.jpg',view:'front three-quarter view'}, {src:'images/rr-sv-3.jpg',view:'front exterior view'}, {src:'images/rr-sv-4.jpg',view:'rear three-quarter view'}, {src:'images/rr-sv-5.jpg',view:'dashboard and interior'}, {src:'images/rr-sv-6.jpg',view:'leather interior seats'}]},
-    {brand:'Lamborghini', name:'Urus S', price:'', type:'Luxury SUV', seats:5, feats:['Yellow / Black','Twin-turbo V8','Panoramic roof'],
+    {brand:'Lamborghini', name:'Urus S', price:'2,300', type:'Luxury SUV', seats:5, feats:['Yellow / Black','Twin-turbo V8','Panoramic roof'],
      images:[{src:'images/urus-s-1.jpg',view:'front three-quarter view'}, {src:'images/urus-s-2.jpg',view:'front three-quarter view'}, {src:'images/urus-s-3.jpg',view:'rear three-quarter view'}, {src:'images/urus-s-4.jpg',view:'rear exterior view'}, {src:'images/urus-s-5.jpg',view:'dashboard and interior'}, {src:'images/urus-s-6.jpg',view:'rear seats'}]},
-    {brand:'Lamborghini', name:'Urus Performante Yellow', price:'', type:'Luxury SUV', seats:5, feats:['Yellow / Black','Performante','Carbon bonnet'],
+    {brand:'Lamborghini', name:'Urus Performante', waName:'Lamborghini Urus Performante (yellow)', price:'2,600', type:'Luxury SUV', seats:5, feats:['Yellow / Black','Performante','Carbon bonnet'],
      images:[{src:'images/urus-perf-yellow-1.jpg',view:'front three-quarter view'}, {src:'images/urus-perf-yellow-2.jpg',view:'front three-quarter view'}, {src:'images/urus-perf-yellow-3.jpg',view:'rear three-quarter view'}, {src:'images/urus-perf-yellow-4.jpg',view:'rear exterior view'}, {src:'images/urus-perf-yellow-5.jpg',view:'dashboard and interior'}, {src:'images/urus-perf-yellow-6.jpg',view:'leather interior seats'}]},
   ],
   chauffeur: [
@@ -963,7 +963,7 @@ function carCard(c,cat){
       <div class="feat-panel"><ul>${c.allFeats.map(f=>`<li>${f}</li>`).join('')}</ul></div>`:''}
       <div class="car-cta">
         <span class="car-specline">${c.type||''}${c.seats?` · ${c.seats} seats`:''}</span>
-        <a class="wa-mini" target="_blank" rel="noopener" href="${waLink(c.brand+' '+c.name)}">
+        <a class="wa-mini" target="_blank" rel="noopener" href="${waLink(c.waName||(c.brand+' '+c.name))}">
           <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.6 2.5.9 3.8.9 6.6 0 12-5.4 12-12S22.6 3 16 3z"/></svg>
           Book
         </a>
