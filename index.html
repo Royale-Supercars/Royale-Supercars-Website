@@ -37,8 +37,8 @@ window.royaleLoadTrackers = function(){
 <link rel="icon" type="image/png" sizes="32x32" href="images/img_000.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/img_001.png">
 <link rel="icon" type="image/png" sizes="192x192" href="images/img_002.png">
-<meta name="description" content="Royale Supercars - Dubai's premium supercar rental and chauffeur service. Brabus, Lamborghini, Mercedes-Maybach, Cadillac Escalade. Delivered to you.">
-<meta name="keywords" content="supercar rental Dubai, luxury car rental Dubai, exotic car rental Dubai, Lamborghini rental Dubai, chauffeur service Dubai, Brabus rental Dubai, Urus rental Dubai, luxury car hire Dubai">
+<meta name="description" content="Royale Supercars - Dubai's premium supercar rental and chauffeur service. Brabus, Mercedes-Maybach, Cadillac Escalade. Delivered to you.">
+<meta name="keywords" content="supercar rental Dubai, luxury car rental Dubai, exotic car rental Dubai, chauffeur service Dubai, Brabus rental Dubai, luxury car hire Dubai">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://royalesupercars.com/">
 
@@ -46,7 +46,7 @@ window.royaleLoadTrackers = function(){
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://royalesupercars.com/">
 <meta property="og:title" content="Royale Supercars - Supercar & Chauffeur Rental, Dubai">
-<meta property="og:description" content="Dubai's premium supercar rental and chauffeur service. Brabus, Lamborghini, Mercedes-Maybach. Delivered to you, no deposit, no hidden fees.">
+<meta property="og:description" content="Dubai's premium supercar rental and chauffeur service. Brabus, Mercedes-Maybach. Delivered to you, no deposit, no hidden fees.">
 <meta property="og:image" content="https://royalesupercars.com/images/img_005.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
@@ -56,7 +56,7 @@ window.royaleLoadTrackers = function(){
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Royale Supercars - Supercar & Chauffeur Rental, Dubai">
-<meta name="twitter:description" content="Dubai's premium supercar rental and chauffeur service. Brabus, Lamborghini, Mercedes-Maybach. Delivered to you, no deposit, no hidden fees.">
+<meta name="twitter:description" content="Dubai's premium supercar rental and chauffeur service. Brabus, Mercedes-Maybach. Delivered to you, no deposit, no hidden fees.">
 <meta name="twitter:image" content="https://royalesupercars.com/images/img_005.jpg">
 
 <!-- Structured Data: LocalBusiness -->
@@ -68,7 +68,7 @@ window.royaleLoadTrackers = function(){
   "image": "https://royalesupercars.com/images/img_005.jpg",
   "url": "https://royalesupercars.com/",
   "telephone": "+971567013448",
-  "priceRange": "AED 1,499 - AED 2,700",
+  "priceRange": "AED 1,499 - AED 1,800",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Dubai",
@@ -835,9 +835,7 @@ const HERO_EMBEDDED={desktop:'images/img_005.jpg',mobile:'images/img_006.jpg'};
    Each car's processed photos, by name. Pick which appear (and their order)
    in the images:[...] arrays inside CONFIG below - just reorder/swap the names. */
 const IMG={
-  huracan:{front:'images/img_007.jpg',rear34:'images/img_008.jpg',rear:'images/img_009.jpg',wheel:'images/img_010.jpg',seats:'images/img_011.jpg',dash:'images/img_012.jpg'},
   g63orange:{front:'images/img_013.jpg',rear:'images/img_014.jpg',wheel:'images/img_015.jpg',dash:'images/img_016.jpg',seats:'images/img_017.jpg'},
-  urus:{front:'images/img_018.jpg',rear:'images/img_019.jpg',side:'images/img_020.jpg',dash:'images/img_021.jpg',seats:'images/img_022.jpg'},
   g63purple:{front:'images/img_023.jpg',rear:'images/img_024.jpg',doorOpen:'images/img_025.jpg',wheel:'images/img_026.jpg',seats:'images/img_027.jpg',dash:'images/img_028.jpg'},
   escalade:{side:'images/img_029.jpg',front:'images/img_030.jpg',captains:'images/img_031.jpg',dash:'images/img_032.jpg',midCabin:'images/img_033.jpg',rearScreens:'images/img_034.jpg'},
   vclassRoyale:{front:'images/img_045.jpg',rear:'images/img_046.jpg',lounge:'images/img_047.jpg',rearScreens:'images/img_048.jpg',midCabin:'images/img_049.jpg'},
@@ -849,17 +847,13 @@ const CONFIG = {
   tiktok: 'royale.supercars',                    // REPLACE with real handle
   heroImage: HERO_EMBEDDED,                      // embedded photo; or set to a path e.g. 'images/hero.jpg'
 
-  /* images: [] of paths, e.g. ['images/huracan-1.jpg','images/huracan-2.jpg'].
+  /* images: [] of paths, e.g. ['images/car-1.jpg','images/car-2.jpg'].
      Empty = elegant placeholder slides (3), so the carousel still works. */
   /* prices are placeholders - replace with your real daily rates */
   supercars: [
     {brand:'Brabus', name:'G63 2025', price:'1,800', type:'Luxury SUV', seats:5,
      feats:['White / Purple','Tuned exhaust','Widebody kit'],
      images:[{src:IMG.g63purple.front,view:'front exterior view'}, {src:IMG.g63purple.rear,view:'rear exterior view'}, {src:IMG.g63purple.doorOpen,view:'door open interior view'}, {src:IMG.g63purple.seats,view:'leather interior seats'}, {src:IMG.g63purple.dash,view:'dashboard and interior'}]},
-    {brand:'Lamborghini', name:'Huracán EVO Spyder', price:'2,700', type:'Convertible supercar', seats:2, feats:['Yellow / Black','Convertible','V10 engine'],
-     images:[{src:IMG.huracan.front,view:'front exterior view'}, {src:IMG.huracan.rear34,view:'rear three-quarter view'}, {src:IMG.huracan.rear,view:'rear exterior view'}, {src:IMG.huracan.seats,view:'leather interior seats'}, {src:IMG.huracan.dash,view:'dashboard and interior'}]},
-    {brand:'Lamborghini', name:'Urus', price:'2,400', type:'Luxury SUV', seats:5, feats:['Yellow / Yellow','Twin-turbo V8'],
-     images:[{src:IMG.urus.front,view:'front exterior view'}, {src:IMG.urus.side,view:'side profile view'}, {src:IMG.urus.rear,view:'rear exterior view'}, {src:IMG.urus.seats,view:'leather interior seats'}, {src:IMG.urus.dash,view:'dashboard and interior'}]},
   ],
   chauffeur: [
     {brand:'Mercedes-Maybach', name:'V-Class - Royale', price:'1,799', type:'VIP luxury van', seats:6, feats:['Massage & reclining seats','PS5 & TV','Rising bar'], allFeats:['Professional chauffeur included','Fuel & Salik road tolls included','Massaging, reclining & temperature-controlled captain seats','Screen master control','Large TV screen','Surround sound system','Rising bar','PS5 onboard','Fridge','Glasses','Folding tables & desks','Charging points','Storage cupboards','Onboard WiFi'],
