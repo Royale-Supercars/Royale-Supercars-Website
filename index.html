@@ -1298,6 +1298,7 @@ setTimeout(()=>document.body.classList.add('loaded'),1200); /* fallback */
   // First visit only: pick a starting currency from the browser's region. AED if unsure.
   function guessCurrency(){
     try{
+      if(/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)) return 'AED'; // search engines always see AED
       const loc=(navigator.languages&&navigator.languages[0])||navigator.language||'';
       const m=loc.match(/[-_]([A-Za-z]{2})$/); const r=m?m[1].toUpperCase():'';
       if(r==='GB') return 'GBP';
